@@ -1,0 +1,19 @@
+{
+  "name": "raiz",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "docusaurus start",
+    "build": "docusaurus build"
+  },
+  "dependencies": {
+    "@docusaurus/core": "^3.0.1",
+    "@docusaurus/plugin-content-blog": "^3.9.1",
+    "@docusaurus/plugin-content-pages": "^3.9.1",
+    "@docusaurus/preset-classic": "^3.0.1",
+    "@docusaurus/theme-live-codeblock": "^3.9.1",
+    "gh-pages": "^6.0.0",
+    "remark-images": "^4.1.0",
+    "remark-video": "^0.10.0"
+  }
+}
