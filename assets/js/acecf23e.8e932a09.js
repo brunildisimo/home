@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkraiz=self.webpackChunkraiz||[]).push([[903],{1912:e=>{e.exports=JSON.parse('{"blogBasePath":"/home/blog","blogTitle":"Blog","authorsListPath":"/home/blog/authors"}')}}]);
