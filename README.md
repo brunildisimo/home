@@ -33,8 +33,8 @@ npm install
 npm run build
 ```
 
-## Deploy
+## Start dev server     
 
 ```bash
-npm run deploy
+npm run start
 ```

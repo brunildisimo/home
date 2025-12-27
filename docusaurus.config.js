@@ -34,7 +34,6 @@ module.exports = {
       items: [
         { to: '/', label: 'Home', position: 'left' },
         { to: '/blog', label: 'Blog', position: 'left' },
-        { to: '/code', label: 'Code', position: 'left' },
         {
           href: 'https://github.com/brunildisimo/home',
           label: 'GitHub',
@@ -50,7 +49,6 @@ module.exports = {
           items: [
             { label: 'Home', to: '/' },
             { label: 'Blog', to: '/blog' },
-            { label: 'Code', to: '/code' },
           ],
         },
         {
